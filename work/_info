@@ -1,0 +1,69 @@
+m255
+K3
+13
+cModel Technology
+dD:\ModelSim\modelsim_ase\examples\Lab5_Zaviruha
+vbit_sum
+I7b4N3CIBWM3^592:?VYPA0
+Vi0BHS<OcnPchBQL1_5GeD2
+Z0 dD:\ModelSim\modelsim_ase\examples\Lab6_Zaviruha
+w1778412056
+8D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/bit_sum.v
+FD:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/bit_sum.v
+L0 1
+Z1 OV;L;6.5b;42
+r1
+31
+Z2 !s102 -nocovercells
+Z3 o-work work -nocovercells -O0
+!s100 ;8`^EThB]TNL[WR0W3W8f2
+!s85 0
+!s101 -O0
+vmy_sum
+Iz?DZ:5bHn5Df`W6jj=]OS0
+Vn158hL=N[R<SmZk``1Kja0
+Z4 dD:\ModelSim\modelsim_ase\examples\Lab6_Zaviruha
+w1778412060
+8D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/my_sum.v
+FD:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/my_sum.v
+L0 1
+R1
+r1
+31
+R2
+R3
+!s100 K^ASXE22R=Q9_24d6e6672
+!s85 0
+!s101 -O0
+vref_sum
+IMB36d5[JcN2[ob5gNbnlz3
+VnX_WX6S=D;k>eid^RN>dK0
+R4
+w1778412065
+8D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/ref_sum.v
+FD:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/ref_sum.v
+L0 1
+R1
+r1
+31
+R2
+R3
+!s100 e]?RUNCElV5OZD08k:@EW3
+!s85 0
+!s101 -O0
+vtest_sum
+!s100 3RG0kflGJD?OZ=;?@gDo03
+IHa1dJZC1ToE57>4zGmN3o1
+V?[S@XOc7;P58OizZje^Po0
+R4
+w1778412068
+8D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/test_sum.v
+FD:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/test_sum.v
+L0 3
+R1
+r1
+!s85 0
+31
+!s101 -O0
+R2
+R3

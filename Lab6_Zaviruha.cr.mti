@@ -1,0 +1,29 @@
+D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/my_sum.v {1 {vlog -work work -nocovercells D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/my_sum.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module my_sum
+
+Top level modules:
+	my_sum
+
+} {} {}} D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/bit_sum.v {1 {vlog -work work -nocovercells D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/bit_sum.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module bit_sum
+
+Top level modules:
+	bit_sum
+
+} {} {}} D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/test_sum.v {1 {vlog -work work -nocovercells D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/test_sum.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module test_sum
+
+Top level modules:
+	test_sum
+
+} {} {}} D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/ref_sum.v {1 {vlog -work work -nocovercells D:/ModelSim/modelsim_ase/examples/Lab6_Zaviruha/ref_sum.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module ref_sum
+
+Top level modules:
+	ref_sum
+
+} {} {}}
